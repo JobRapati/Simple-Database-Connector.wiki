@@ -18,15 +18,15 @@ Let's take a look at how the function would look when using it in a script, agai
 
 Now if we would use this to actually select things it could look like this:
 
-`$columns = array("column1", "column2");
+`$columns = array("column1", "column2");`
 
-$dbconnect->selectorderby($columns, "table", "column1");`
+`$dbconnect->selectorderby($columns, "table", "column1");`
 
 This way we would select all the rows from column1 and column2 in table "table" in ascending order.
 If we want to order it descending it would look as follows:
 
-`$columns = array("column1", "column2");
+`$columns = array("column1", "column2");`
 
-$dbconnect->selectorderby($columns, "table", "column1", "DESC");`
+`$dbconnect->selectorderby($columns, "table", "column1", "DESC");`
 
 This way, again we select all the rows from column1 and column2 from table "table" but now in descending order
